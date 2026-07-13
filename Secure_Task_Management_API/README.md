@@ -43,9 +43,10 @@ Task fields:
 
 ## Security
 
-- bcrypt password encryption
-- JWT protected routes
-- Environment variables (.env)
+- Password hashing using bcrypt
+- JWT authentication and protected routes
+- JWT token expiration handling
+- Environment variables for sensitive data
 - Request validation
 - Centralized error handling
 
@@ -58,7 +59,29 @@ Task fields:
 - JWT
 - bcrypt
 
+## Project Structure
+
+Secure_Task_Management_API
+
+│
+├── server
+│   ├── config
+│   ├── controllers
+│   ├── middleware
+│   ├── models
+│   ├── routes
+│   ├── server.js
+│   └── package.json
+│
+└── README.md
+
 ## API Endpoints
+
+## Authentication Header
+
+For protected routes, include JWT token:
+
+Authorization: Bearer YOUR_JWT_TOKEN
 
 ### Authentication
 
@@ -110,28 +133,44 @@ GET
 
 ## Installation
 
-Clone repository:
+### Clone Repository
 
-git clone your-repository-url
+git clone https://github.com/Arifa-Muhammad/Secure_Task_Management_API.git
 
 
-Install dependencies:
+### Navigate to Server
+
+cd Secure_Task_Management_API/server
+
+
+### Install Dependencies
 
 npm install
 
 
-Create .env file:
+### Environment Variables
 
-MONGO_URI=your_mongodb_url
+Create a `.env` file:
+
+MONGO_URI=mongodb://127.0.0.1:27017/secure_task_management
 
 JWT_SECRET=your_secret_key
 
 PORT=5000
 
 
-Run server:
+### Run Application
 
 node server.js
+
+## Testing
+
+API endpoints were tested using Thunder Client.
+
+## Repository
+
+GitHub:
+https://github.com/Arifa-Muhammad/Secure_Task_Management_API
 
 
 ## Author
