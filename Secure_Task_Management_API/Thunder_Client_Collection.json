@@ -1,0 +1,153 @@
+{
+  "clientName": "Thunder Client",
+  "collectionName": "Secure Task Management API",
+  "dateExported": "2026-07-13",
+  "version": "1.1",
+  "folders": [
+    {
+      "name": "Authentication",
+      "requests": [
+        {
+          "name": "Register User",
+          "method": "POST",
+          "url": "http://localhost:5000/api/auth/register",
+          "body": {
+            "type": "json",
+            "raw": "{\n  \"name\": \"Test User\",\n  \"email\": \"test@gmail.com\",\n  \"password\": \"123456\"\n}"
+          }
+        },
+        {
+          "name": "Login User",
+          "method": "POST",
+          "url": "http://localhost:5000/api/auth/login",
+          "body": {
+            "type": "json",
+            "raw": "{\n  \"email\": \"test@gmail.com\",\n  \"password\": \"123456\"\n}"
+          }
+        },
+        {
+          "name": "Logout User",
+          "method": "POST",
+          "url": "http://localhost:5000/api/auth/logout"
+        }
+      ]
+    },
+    {
+      "name": "Users",
+      "requests": [
+        {
+          "name": "Get Profile",
+          "method": "GET",
+          "url": "http://localhost:5000/api/users/profile",
+          "headers": [
+            {
+              "name": "Authorization",
+              "value": "Bearer YOUR_TOKEN"
+            }
+          ]
+        },
+        {
+          "name": "Update Profile",
+          "method": "PUT",
+          "url": "http://localhost:5000/api/users/profile",
+          "headers": [
+            {
+              "name": "Authorization",
+              "value": "Bearer YOUR_TOKEN"
+            }
+          ],
+          "body": {
+            "type": "json",
+            "raw": "{\n  \"name\": \"Updated User\"\n}"
+          }
+        },
+        {
+          "name": "Change Password",
+          "method": "PUT",
+          "url": "http://localhost:5000/api/users/change-password",
+          "headers": [
+            {
+              "name": "Authorization",
+              "value": "Bearer YOUR_TOKEN"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tasks",
+      "requests": [
+        {
+          "name": "Create Task",
+          "method": "POST",
+          "url": "http://localhost:5000/api/tasks",
+          "headers": [
+            {
+              "name": "Authorization",
+              "value": "Bearer YOUR_TOKEN"
+            }
+          ],
+          "body": {
+            "type": "json",
+            "raw": "{\n  \"title\": \"Complete API\",\n  \"description\": \"Finish backend\",\n  \"priority\": \"High\",\n  \"status\": \"Pending\",\n  \"dueDate\": \"2026-07-15\"\n}"
+          }
+        },
+        {
+          "name": "Get Tasks",
+          "method": "GET",
+          "url": "http://localhost:5000/api/tasks?page=1&limit=5",
+          "headers": [
+            {
+              "name": "Authorization",
+              "value": "Bearer YOUR_TOKEN"
+            }
+          ]
+        },
+        {
+          "name": "Search Tasks",
+          "method": "GET",
+          "url": "http://localhost:5000/api/tasks?search=API",
+          "headers": [
+            {
+              "name": "Authorization",
+              "value": "Bearer YOUR_TOKEN"
+            }
+          ]
+        },
+        {
+          "name": "Get Single Task",
+          "method": "GET",
+          "url": "http://localhost:5000/api/tasks/:id",
+          "headers": [
+            {
+              "name": "Authorization",
+              "value": "Bearer YOUR_TOKEN"
+            }
+          ]
+        },
+        {
+          "name": "Update Task",
+          "method": "PUT",
+          "url": "http://localhost:5000/api/tasks/:id",
+          "headers": [
+            {
+              "name": "Authorization",
+              "value": "Bearer YOUR_TOKEN"
+            }
+          ]
+        },
+        {
+          "name": "Delete Task",
+          "method": "DELETE",
+          "url": "http://localhost:5000/api/tasks/:id",
+          "headers": [
+            {
+              "name": "Authorization",
+              "value": "Bearer YOUR_TOKEN"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
